@@ -48,6 +48,10 @@ jobs:
           echo "PROJECT_DIR=$PROJECT_DIR" >> "$GITHUB_ENV"
           echo "Found project at: $PROJECT_DIR"
 
+      - name: Apply CHANO Gamepad layout fix
+        run: |
+          python3 .github/scripts/apply-gamepad-fix.py "$PROJECT_DIR/app/src/main/assets/gamepad/index.html"
+
       - name: Download PPSSPP source if needed
         run: |
           if [ -f "$PROJECT_DIR/scripts/fetch-ppsspp.sh" ]; then

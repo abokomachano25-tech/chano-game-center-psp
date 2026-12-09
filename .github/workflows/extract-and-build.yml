@@ -5,6 +5,7 @@ on:
     paths:
       - "CHANO-GAME-CENTER-PSP-Edition-1.0-GITHUB-READY.zip"
       - ".github/workflows/extract-and-build.yml"
+      - ".github/scripts/apply-gamepad-fix.py"
   workflow_dispatch:
 
 permissions:

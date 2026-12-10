@@ -62,6 +62,12 @@ jobs:
             exit 1
           fi
 
+      - name: Inspect persistent PSP storage integration
+        run: |
+          echo "=== App storage and PSP save-path references ==="
+          grep -RInE "getExternalFilesDir|getFilesDir|setSavePath|memstick|ACTION_OPEN_DOCUMENT_TREE|DocumentFile|PSP/SAVEDATA|savePath|Storage Access Framework" "$PROJECT_DIR/app/src/main" "$PROJECT_DIR"/lib 2>/dev/null | head -200 || true
+          echo "=== Android storage permissions and SDK settings ==="
+          grep -RInE "WRITE_EXTERNAL_STORAGE|READ_EXTERNAL_STORAGE|MANAGE_EXTERNAL_STORAGE|targetSdk|requestLegacyExternalStorage" "$PROJECT_DIR/app/src/main" 2>/dev/null | head -100 || true
       - name: Build release APK
         run: |
           cd "$PROJECT_DIR"

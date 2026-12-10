@@ -53,6 +53,10 @@ jobs:
         run: |
           python3 .github/scripts/apply-gamepad-fix.py "$PROJECT_DIR/app/src/main/assets/gamepad/index.html"
 
+      - name: Apply persistent PSP save storage
+        run: |
+          python3 .github/scripts/apply-persistent-saves.py "$PROJECT_DIR"
+
       - name: Download PPSSPP source if needed
         run: |
           if [ -f "$PROJECT_DIR/scripts/fetch-ppsspp.sh" ]; then

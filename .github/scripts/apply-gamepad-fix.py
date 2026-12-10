@@ -14,15 +14,15 @@ original = """  #faces{position:relative;width:min(40vh,26vw);height:min(40vh,26
 
 previous = """  #faces{position:relative;width:min(48vh,30vw);height:min(48vh,30vw);transform:translateY(6vh)}
   /* Action buttons enlarged by about 20%, with comfortable spacing. */
-  #faces .btn{position:absolute;width:34%;height:34%;border-radius:50%;font-size:4.8vh}
+  #faces .btn{position:absolute;width:36%;height:36%;border-radius:50%;font-size:5vh}
   .triangle{left:33%;top:0;color:#3ddc97}.cross{left:33%;bottom:0;color:#4da3ff}.square{left:0;top:33%;color:#ff7ad9}.circle{right:0;top:33%;color:#ff5c5c}
-  @media (max-height:600px){#faces{width:min(48vh,30vw);height:min(48vh,30vw);transform:translateY(4vh)}#faces .btn{font-size:4.6vh}}"""
+  @media (max-height:600px){#faces{width:min(48vh,30vw);height:min(48vh,30vw);transform:translateY(4vh)}#faces .btn{font-size:4.8vh}}"""
 
-updated = """  #faces{position:relative;width:min(48vh,30vw);height:min(48vh,30vw);transform:translateY(8vh)}
-  /* Action buttons stay enlarged and sit a little lower on screen. */
+updated = """  #faces{position:relative;width:min(50vh,31vw);height:min(50vh,31vw);transform:translateY(10vh)}
+  /* Action buttons are slightly larger and moved farther down. */
   #faces .btn{position:absolute;width:34%;height:34%;border-radius:50%;font-size:4.8vh}
   .triangle{left:33%;top:0;color:#3ddc97}.cross{left:33%;bottom:0;color:#4da3ff}.square{left:0;top:33%;color:#ff7ad9}.circle{right:0;top:33%;color:#ff5c5c}
-  @media (max-height:600px){#faces{width:min(48vh,30vw);height:min(48vh,30vw);transform:translateY(5vh)}#faces .btn{font-size:4.6vh}}"""
+  @media (max-height:600px){#faces{width:min(50vh,31vw);height:min(50vh,31vw);transform:translateY(6vh)}#faces .btn{font-size:4.6vh}}"""
 
 if updated in content:
     print("Gamepad buttons are already at the lower position.")
